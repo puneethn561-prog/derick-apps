@@ -9,7 +9,7 @@
       "what": "thumbnail"
     }
   ],
-  "auth_checked": "2026-11-29",
+  "auth_checked": "2026-11-30",
   "baselined": true,
   "check_seen": [],
   "cleanup": {},
@@ -90,7 +90,7 @@
     }
   },
   "yt_quota": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "used": 1
   }
 }
