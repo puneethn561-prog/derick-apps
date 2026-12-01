@@ -7,6 +7,22 @@
       "platform": "dailymotion",
       "time": "2026-11-25T13:10+05:30",
       "what": "thumbnail"
+    },
+    {
+      "error": "Dailymotion thumbnail 401: {\"error\":{\"more_info\":\"https:\\/\\/developer.dailymotion.com\\/api#error-codes\",\"code\":401,\"message\":\"V2 tokens require valid V2 authentication.\",\"type\":\"invalid_parameter\",\"error_data\":{\"reason\":\"invalid_token\"}}}",
+      "hint": "Permission / login problem on this platform.",
+      "item": "Doctor-Doom-Reel/Doctor-Doom-Reel / DoctorDoomReelDoctorDoomReel",
+      "platform": "dailymotion",
+      "time": "2026-12-01T07:36+05:30",
+      "what": "thumbnail"
+    },
+    {
+      "error": "Meta API 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+      "hint": "",
+      "item": "Doctor-Doom-Reel/Doctor-Doom-Reel / DoctorDoomReelDoctorDoomReel",
+      "platform": "instagram",
+      "time": "2026-12-01T07:37+05:30",
+      "what": "upload"
     }
   ],
   "auth_checked": "2026-11-30",
@@ -61,9 +77,11 @@
     },
     "1ScexQ01qLYgF0jwpk9oAAEzXRK_JbhzJ::Doctor-Doom-Reel:DoctorDoomReelDoctorDoomReel": {
       "dailymotion": {
+        "id": false,
         "needs_reschedule": false,
+        "published_at": "2026-12-01T07:36:42.743631+05:30",
         "slot": "2026-12-01T07:00:00+05:30",
-        "status": "queued",
+        "status": "published",
         "track": "reel"
       },
       "facebook": {
@@ -75,9 +93,10 @@
         "track": "reel"
       },
       "instagram": {
+        "error": "Meta API 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
         "needs_reschedule": false,
         "slot": "2026-12-01T07:00:00+05:30",
-        "status": "queued",
+        "status": "failed",
         "track": "reel"
       },
       "kind": "reel",
