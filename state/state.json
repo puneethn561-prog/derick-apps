@@ -25,10 +25,16 @@
       "what": "upload"
     }
   ],
-  "auth_checked": "2026-12-03",
+  "auth_checked": "2026-12-04",
   "baselined": true,
   "check_seen": [],
-  "cleanup": {},
+  "cleanup": {
+    "1ScexQ01qLYgF0jwpk9oAAEzXRK_JbhzJ": {
+      "delete_after_days": 30,
+      "last_posted": "2026-12-04T07:00:00+05:30",
+      "name": "Doctor-Doom-Reel/Doctor-Doom-Reel"
+    }
+  },
   "items": {
     "1Ae9y14v28rvis8YrbJUskolo0FOi02jj:::REEL03GTA6SKIPWORK": {
       "dailymotion": {
@@ -112,7 +118,7 @@
     }
   },
   "yt_quota": {
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "used": 1
   }
 }
