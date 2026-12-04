@@ -93,10 +93,13 @@
         "track": "reel"
       },
       "instagram": {
+        "comment_id": "none",
         "error": "Meta API 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+        "id": "17877624909650058",
         "needs_reschedule": false,
+        "published_at": "2026-12-04T07:28:52.176793+05:30",
         "slot": "2026-12-04T07:00:00+05:30",
-        "status": "queued",
+        "status": "published",
         "track": "reel"
       },
       "kind": "reel",
