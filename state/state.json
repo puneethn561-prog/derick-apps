@@ -25,7 +25,7 @@
       "what": "upload"
     }
   ],
-  "auth_checked": "2026-12-05",
+  "auth_checked": "2026-12-06",
   "baselined": true,
   "check_seen": [],
   "cleanup": {
@@ -119,6 +119,6 @@
   },
   "yt_quota": {
     "day": "2026-12-05",
-    "used": 1
+    "used": 2
   }
 }
