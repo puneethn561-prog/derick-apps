@@ -1,31 +1,15 @@
 {
   "alerts_log": [
     {
-      "error": "Dailymotion thumbnail 401: {\"error\":{\"more_info\":\"https:\\/\\/developer.dailymotion.com\\/api#error-codes\",\"code\":401,\"message\":\"V2 tokens require valid V2 authentication.\",\"type\":\"invalid_parameter\",\"error_data\":{\"reason\":\"invalid_token\"}}}",
+      "error": "Dailymotion /v2/me 401: {\"error\":{\"code\":\"INVALID_AUTHORIZATION\",\"message\":\"The authorization is invalid.\",\"correlation_id\":\"gBTAwJNuT5U5549lRqGpAuX3eyE7\",\"details\":{\"param\":\"authorization\"},\"documentation_url\":\"https://developers.dailymotion.com/reference/api-errors\"}}",
       "hint": "Permission / login problem on this platform.",
-      "item": "03-gta6-skipwork-upload-pack / REEL 03 — GTA 6 SKIP WORK",
+      "item": "(login check)",
       "platform": "dailymotion",
-      "time": "2026-11-25T13:10+05:30",
-      "what": "thumbnail"
-    },
-    {
-      "error": "Dailymotion thumbnail 401: {\"error\":{\"more_info\":\"https:\\/\\/developer.dailymotion.com\\/api#error-codes\",\"code\":401,\"message\":\"V2 tokens require valid V2 authentication.\",\"type\":\"invalid_parameter\",\"error_data\":{\"reason\":\"invalid_token\"}}}",
-      "hint": "Permission / login problem on this platform.",
-      "item": "Doctor-Doom-Reel/Doctor-Doom-Reel / DoctorDoomReelDoctorDoomReel",
-      "platform": "dailymotion",
-      "time": "2026-12-01T07:36+05:30",
-      "what": "thumbnail"
-    },
-    {
-      "error": "Meta API 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-      "hint": "",
-      "item": "Doctor-Doom-Reel/Doctor-Doom-Reel / DoctorDoomReelDoctorDoomReel",
-      "platform": "instagram",
-      "time": "2026-12-01T07:37+05:30",
-      "what": "upload"
+      "time": "2026-12-30T07:48+05:30",
+      "what": "auth"
     }
   ],
-  "auth_checked": "2026-12-29",
+  "auth_checked": "2026-12-30",
   "baselined": true,
   "check_seen": [],
   "cleanup": {
@@ -118,7 +102,7 @@
     }
   },
   "yt_quota": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "used": 1
   }
 }
