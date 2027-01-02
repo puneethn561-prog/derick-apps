@@ -9,7 +9,7 @@
       "what": "auth"
     }
   ],
-  "auth_checked": "2027-01-01",
+  "auth_checked": "2027-01-02",
   "baselined": true,
   "check_seen": [],
   "cleanup": {
@@ -102,7 +102,7 @@
     }
   },
   "yt_quota": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "used": 1
   }
 }
